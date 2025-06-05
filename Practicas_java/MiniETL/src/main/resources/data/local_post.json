@@ -1,0 +1,32 @@
+[
+  {
+    "userId": 101,
+    "id": 1001,
+    "title": "Post Local Premium 1",
+    "body": "Este es un post de ejemplo desde fuente local para usuario premium."
+  },
+  {
+    "userId": 102,
+    "id": 1002,
+    "title": "Post Local Premium 2",
+    "body": "Otro post local con contenido de prueba para categoría premium."
+  },
+  {
+    "userId": 105,
+    "id": 1003,
+    "title": "Post Local Standard",
+    "body": "Post de ejemplo para categoría standard desde archivo local."
+  },
+  {
+    "userId": 108,
+    "id": 1004,
+    "title": "Post Local Basic",
+    "body": "Post básico desde fuente local de datos."
+  },
+  {
+    "userId": 101,
+    "id": 1005,
+    "title": "Post Local Largo Premium",
+    "body": "Este es un post muy largo desde archivo local que debería ser categorizado como post largo debido a su extensión de contenido que supera el límite establecido para posts normales."
+  }
+]

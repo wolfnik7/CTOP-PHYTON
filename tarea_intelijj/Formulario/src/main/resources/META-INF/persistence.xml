@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+    <persistence-unit name="myPU" transaction-type="RESOURCE_LOCAL">
+        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+        <class>com.example.formulario.Productos</class>
+
+
+        <!-- Habilitar la detección automática de clases de entidad -->
+        <!--        <exclude-unlisted-classes>false</exclude-unlisted-classes>-->
+
+        <properties>
+            <!-- Configuración de conexión con MariaDB -->
+            <property name="jakarta.persistence.jdbc.driver" value="org.mariadb.jdbc.Driver"/>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:mariadb://127.0.0.1:3306/jpa"/>
+            <property name="jakarta.persistence.jdbc.user" value="frabaigar"/>
+            <property name="jakarta.persistence.jdbc.password" value="foc"/>
+
+            <!-- Especificar el dialecto de MariaDB -->
+            <property name="eclipselink.target-database" value="MySQL"/>
+
+            <!-- Logs de EclipseLink -->
+            <property name="eclipselink.logging.level" value="FINEST"/>
+
+            <!-- Configuración de generación de tablas -->
+            <!--            <property name="jakarta.persistence.schema-generation.database.action" value="drop-and-create"/>-->
+            <property name="jakarta.persistence.schema-generation.database.action" value="create"/>
+        </properties>
+    </persistence-unit>
+</persistence>
