@@ -1,0 +1,50 @@
+## Cómo comprobar que la Tarea 4 funciona
+
+Sigue estos pasos para verificar manualmente la funcionalidad del carrito de compras.
+
+### Pasos
+
+1.  **Iniciar en el Catálogo:**
+    -   Abre tu navegador y navega a la URL de `catalog.php` (ej. `http://localhost/tarea-4-carrito-cookie/catalog.php`).
+    -   **Resultado Esperado:** Verás una lista de productos como "Laptop Pro", "Teclado Mecánico", etc., cada uno con su precio y un formulario para añadir al carrito.
+
+2.  **Añadir un Producto:**
+    -   En el producto "Laptop Pro", deja la cantidad en `1` y haz clic en "Añadir al carrito".
+    -   **Resultado Esperado:** La página se recargará y volverás a ver el catálogo. No hay una confirmación visual inmediata en esta página, pero el producto ya está en la cookie.
+
+3.  **Añadir otro Producto (con más cantidad):**
+    -   En el producto "Ratón Inalámbrico", cambia la cantidad a `3`.
+    -   Haz clic en "Añadir al carrito".
+    -   La página se recargará de nuevo.
+
+4.  **Ver el Carrito:**
+    -   Haz clic en el enlace/botón "Ver Carrito" en la parte superior de la página.
+    -   **Resultado Esperado:** Serás llevado a `mostrar_carrito.php`. Deberías ver una tabla con dos filas:
+        -   **Fila 1:** Producto "Laptop Pro", Precio Unitario "$1,200.50", Cantidad `1`, Subtotal "$1,200.50".
+        -   **Fila 2:** Producto "Ratón Inalámbrico", Precio Unitario "$40.25", Cantidad `3`, Subtotal "$120.75".
+        -   Al final de la tabla, el **Total** debe ser "**$1,321.25**".
+
+5.  **Actualizar la Cantidad de un Producto:**
+    -   En la fila de "Laptop Pro", el campo de cantidad muestra `1`. Cámbialo a `2`.
+    -   Haz clic en el botón "Actualizar" de esa misma fila.
+    -   **Resultado Esperado:** La página se recargará. La tabla ahora mostrará:
+        -   **Fila 1:** Cantidad `2`, Subtotal "$2,401.00".
+        -   El **Total** general se habrá actualizado a "**$2,521.75**".
+
+6.  **Quitar un Producto:**
+    -   En la fila de "Ratón Inalámbrico", haz clic en el botón "Quitar".
+    -   **Resultado Esperado:** La página se recargará. La tabla ahora solo contendrá una fila, la de "Laptop Pro".
+        -   El **Total** se habrá actualizado a "**$2,401.00**".
+
+7.  **Vaciar el Carrito:**
+    -   Quita el último producto que queda ("Laptop Pro") haciendo clic en su botón "Quitar".
+    -   **Resultado Esperado:** La página se recargará y mostrará el mensaje: "Tu carrito está vacío.", junto con un botón para "Volver al catálogo".
+
+### Comprobación en Herramientas del Desarrollador (Opcional)
+
+-   Abre las herramientas de desarrollador (F12) y ve a la pestaña "Aplicación" > "Cookies".
+-   Busca la cookie llamada `cart` para tu dominio.
+-   **Contenido esperado:** El valor de la cookie será una cadena de texto en formato JSON. Después del paso 3, debería ser algo similar a esto (el orden de las propiedades puede variar):
+    -   `{"1":{"id":1,"quantity":1},"4":{"id":4,"quantity":3}}`
+-   Observa cómo este valor cambia a medida que añades, actualizas o quitas productos.
+-   Cuando el carrito se vacía, el valor de la cookie se convierte en `{}` (un objeto JSON vacío).

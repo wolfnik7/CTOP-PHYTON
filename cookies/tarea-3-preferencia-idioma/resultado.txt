@@ -1,0 +1,41 @@
+## Cómo comprobar que la Tarea 3 funciona
+
+Sigue estos pasos para verificar manualmente la funcionalidad.
+
+### Pasos
+
+1.  **Primera Visita (Sin cookie):**
+    -   Abre tu navegador y navega a la URL donde se encuentra `index.php` (ej. `http://localhost/tarea-3-preferencia-idioma/index.php`).
+    -   **Resultado Esperado:** Deberías ver un formulario para seleccionar el idioma. El título principal dirá "Selecciona tu idioma:" y debajo "Select your language:".
+
+2.  **Establecer Preferencia de Idioma (Inglés):**
+    -   En el menú desplegable, selecciona "English".
+    -   Haz clic en el botón "Save Preference".
+    -   **Resultado Esperado:** La página se recargará automáticamente. El contenido ahora estará en inglés:
+        -   Título de la página (en la pestaña del navegador): "Welcome to Our Site".
+        -   Encabezado: "Homepage".
+        -   Texto: "This is an example of content in English." y "The language is stored in a persistent cookie."
+        -   En la parte inferior, un botón con el texto "Reset language".
+
+3.  **Verificar Persistencia de la Cookie:**
+    -   Cierra la pestaña del navegador o incluso el navegador completo.
+    -   Vuelve a abrir el navegador y accede a la misma URL de `index.php`.
+    -   **Resultado Esperado:** La página debería cargarse directamente en inglés, sin mostrar el selector de idioma. Esto confirma que la cookie `lang` se ha guardado correctamente.
+
+4.  **Restablecer el Idioma:**
+    -   Con la página mostrándose en inglés, haz clic en el botón "Reset language" en la parte inferior.
+    -   **Resultado Esperado:** La página se recargará y volverá a mostrar el selector de idioma inicial, igual que en el paso 1. Esto confirma que la cookie ha sido eliminada.
+
+5.  **Establecer Preferencia de Idioma (Español):**
+    -   Ahora, en el selector, elige "Español" y haz clic en "Guardar Preferencia".
+    -   **Resultado Esperado:** La página se recargará y mostrará el contenido en español:
+        -   Título de la página: "Bienvenido a Nuestro Sitio".
+        -   Encabezado: "Página de Inicio".
+        -   Texto: "Este es un ejemplo de contenido en español." y "El idioma se guarda en una cookie persistente."
+        -   En la parte inferior, un botón con el texto "Restablecer idioma".
+
+### Comprobación en Herramientas del Desarrollador (Opcional)
+
+-   Mientras realizas los pasos, puedes tener las herramientas de desarrollador abiertas (F12) en la pestaña "Aplicación" > "Cookies".
+-   **Al seleccionar idioma:** Verás aparecer una cookie `lang` con el valor `en` o `es` y una fecha de expiración de 1 año en el futuro.
+-   **Al restablecer idioma:** Verás que la cookie `lang` desaparece de la lista.

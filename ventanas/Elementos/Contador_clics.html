@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contador de clics</title>
+    <script>
+        function contador(){
+            let contador = 0;
+            let boton = document.createElement("button");
+            boton.textContent = "Haz clic";
+            boton.onclick = function() {
+                contador++;
+
+                let p = document.createElement("p");
+                p.textContent = "Has hecho " + contador + " clics";
+                document.body.appendChild(p);
+            };
+            document.body.appendChild(boton);
+        }
+
+    </script>
+</head>
+<body onload="contador()">
+
+</body>
+</html>

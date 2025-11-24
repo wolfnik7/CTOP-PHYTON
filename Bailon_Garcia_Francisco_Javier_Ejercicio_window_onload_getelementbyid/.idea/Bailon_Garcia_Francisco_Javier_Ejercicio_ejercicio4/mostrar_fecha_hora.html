@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mostrar Fecha y Hora</title>
+</head>
+<body>
+
+  <p id="fechaHora"></p>
+
+  <script>
+    window.onload = function() {
+      document.getElementById('fechaHora').innerText = new Date().toLocaleString();
+    };
+  </script>
+
+</body>
+</html>

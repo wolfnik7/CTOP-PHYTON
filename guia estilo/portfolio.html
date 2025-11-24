@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Francisco Javier</title>
+    <style>
+        /* --- Principios de Diseño ---
+         * Este diseño aplica varios principios de la Gestalt:
+         * 1. PROXIMIDAD: El espaciado (margin-bottom) entre las secciones <section> agrupa visualmente el contenido de cada una.
+         *    Cada título está cerca de su contenido, formando una unidad lógica.
+         * 2. SIMILITUD: Todos los títulos de sección (h2) tienen el mismo estilo (tamaño, color, borde inferior),
+         *    lo que indica que tienen la misma función jerárquica. Lo mismo ocurre con las tarjetas de proyectos.
+         * 3. CIERRE / REGIÓN COMÚN: Las "tarjetas" (.card) tienen un fondo y un borde definidos. Esto crea un límite
+         *    visual que hace que nuestro cerebro perciba todo lo que está dentro como un grupo unificado y completo,
+         *    separado del fondo de la página.
+        */
+
+        :root {
+            --color-primario: #007BFF;
+            --color-fondo: #f4f7f6;
+            --color-tarjeta: #ffffff;
+            --color-texto: #333;
+            --color-sombra: rgba(0, 0, 0, 0.1);
+            --radio-borde: 8px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--color-tarjeta);
+            padding: 30px 40px;
+            border-radius: var(--radio-borde);
+            box-shadow: 0 4px 15px var(--color-sombra); /* Principio de Cierre/Región Común */
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            color: var(--color-primario);
+            font-size: 2.5em;
+        }
+
+        header .subtitle {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+            color: #555;
+            font-weight: 300;
+        }
+
+        section {
+            margin-bottom: 40px; /* Principio de Proximidad */
+        }
+
+        h2 {
+            font-size: 1.8em;
+            color: var(--color-primario);
+            border-bottom: 2px solid var(--color-primario); /* Principio de Similitud */
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category h3 {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .skill-category ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .skill-category li {
+            background-color: #e9ecef;
+            padding: 8px 12px;
+            border-radius: 5px;
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            /* Principios de Similitud y Cierre/Región Común */
+            background-color: var(--color-fondo);
+            border: 1px solid #e0e0e0;
+            border-radius: var(--radio-borde);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px var(--color-sombra);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: var(--color-primario);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Francisco Javier</h1>
+            <p class="subtitle">Programador | Técnico 3D y Videojuegos | Especialista en IA y Automatización</p>
+        </header>
+
+        <main>
+            <section id="sobre-mi">
+                <h2>Sobre Mí</h2>
+                <p>
+                    Soy un profesional polivalente con una sólida base en programación y un profundo interés en la convergencia de la tecnología y la creatividad. Mi especialización en Inteligencia Artificial y automatizaciones con N8N, combinada con mi experiencia como técnico en animaciones 3D y videojuegos, me permite abordar problemas complejos desde una perspectiva única, creando soluciones eficientes, automatizadas y visualmente atractivas. Busco aplicar mis habilidades para desarrollar productos innovadores que aporten un valor tangible a la empresa.
+                </p>
+            </section>
+
+            <section id="aptitudes">
+                <h2>Aptitudes y Capacidades</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>IA y Automatización</h3>
+                        <ul>
+                            <li>Diseño e implementación de flujos de trabajo con N8N</li>
+                            <li>Integración de APIs para automatizar procesos</li>
+                            <li>Modelos de Machine Learning (Clasificación, Regresión)</li>
+                            <li>Procesamiento de Lenguaje Natural (NLP)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Programación y Desarrollo</h3>
+                        <ul>
+                            <li>Python (Pandas, Flask, Scikit-learn)</li>
+                            <li>JavaScript (Node.js, React)</li>
+                            <li>Bases de Datos (SQL, MongoDB)</li>
+                            <li>Control de Versiones (Git y GitHub)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Animación 3D y Videojuegos</h3>
+                        <ul>
+                            <li>Modelado, texturizado y rigging de personajes</li>
+                            <li>Motores de Videojuegos (Unity, Unreal Engine)</li>
+                            <li>Optimización de assets para rendimiento en tiempo real</li>
+                            <li>Diseño de niveles y mecánicas de juego</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="formacion">
+                <h2>Formación Académica</h2>
+                <!-- Rellena aquí tu formación -->
+                <div class="project-card">
+                    <h3>[Nombre del Título o Certificación]</h3>
+                    <p><strong>[Nombre de la Institución]</strong> | [Año de Inicio] - [Año de Finalización]</p>
+                    <p>Breve descripción de lo aprendido o logros destacados.</p>
+                </div>
+            </section>
+
+            <section id="proyectos">
+                <h2>Proyectos Destacados</h2>
+                <div class="projects-grid">
+                    <!-- Rellena aquí tus proyectos -->
+                    <div class="project-card">
+                        <h3>Proyecto de Automatización con N8N</h3>
+                        <p>Desarrollo de un flujo de trabajo automatizado que integra [API 1], [API 2] y [Base de Datos] para optimizar el proceso de [nombre del proceso], reduciendo el tiempo de ejecución en un 90%.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Videojuego para Móviles</h3>
+                        <p>Creación de un videojuego de puzles en Unity, responsable del diseño de mecánicas, programación en C# y modelado de todos los assets 3D.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Dashboard con IA</h3>
+                        <p>Implementación de un dashboard en Python que utiliza un modelo de IA para predecir [métrica a predecir] basándose en datos históricos, ayudando a la toma de decisiones.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Contacto: <a href="mailto:tuemail@example.com">tuemail@example.com</a> | <a href="https://www.linkedin.com/in/tu-perfil/" target="_blank">LinkedIn</a></p>
+            <p>&copy; 2024 Francisco Javier. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+</body>
+</html>

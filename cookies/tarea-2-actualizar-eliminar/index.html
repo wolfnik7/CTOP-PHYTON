@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionar Cookie</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Actualizar y Borrar Cookie</h1>
+        
+        <article>
+            <h2>Actualizar Cookie 'usuario'</h2>
+            <form action="actualizar_cookie.php" method="post">
+                <label for="nuevo_valor">Nuevo valor para la cookie 'usuario':</label>
+                <input type'="text" id="nuevo_valor" name="nuevo_valor" required>
+                <button type="submit">Actualizar Cookie</button>
+            </form>
+        </article>
+
+        <article>
+            <h2>Estado Actual de la Cookie</h2>
+            <p>Puedes ver el estado actual de la cookie aquí:</p>
+            <a href="../tarea-1-cookie-basica/leer_cookie.php" role="button" class="secondary">Leer Cookie (Tarea 1)</a>
+        </article>
+
+        <article>
+            <h2>Borrar Cookie</h2>
+            <p>Haz clic en el siguiente botón para borrar la cookie 'usuario'.</p>
+            <form action="borrar_cookie.php" method="post">
+                <button type="submit" class="contrast">Borrar Cookie</button>
+            </form>
+        </article>
+
+    </main>
+</body>
+</html>

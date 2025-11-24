@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cambiar Imagen</title>
+</head>
+<body>
+
+    <img id="imagen" src="https://picsum.photos/200/300" alt="Imagen inicial">
+    <br>
+    <button onclick="cambiarImagen()">Cambiar Imagen</button>
+
+    <script>
+        function cambiarImagen() {
+            var imagen = document.getElementById('imagen');
+            if (imagen.src.includes('300')) {
+                imagen.src = 'https://picsum.photos/200/301';
+                imagen.alt = 'Segunda imagen';
+            } else {
+                imagen.src = 'https://picsum.photos/200/300';
+                imagen.alt = 'Imagen inicial';
+            }
+        }
+    </script>
+
+</body>
+</html>

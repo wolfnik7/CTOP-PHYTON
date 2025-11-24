@@ -1,0 +1,43 @@
+## Cómo comprobar que la Tarea 2 funciona
+
+Sigue estos pasos para verificar manualmente la funcionalidad.
+
+### Prerrequisito
+
+- Asegúrate de haber establecido primero la cookie `usuario` visitando `../tarea-1-cookie-basica/set_cookie.php`. El valor inicial será `alumno123`.
+
+### Pasos para Actualizar
+
+1.  **Abrir la interfaz:**
+    -   Navega a la URL de `index.html` en el directorio de la Tarea 2 (ej. `http://localhost/tarea-2-actualizar-eliminar/index.html`).
+
+2.  **Introducir nuevo valor:**
+    -   En el formulario "Actualizar Cookie 'usuario'", introduce un nuevo valor. Por ejemplo: `visitante_456`.
+
+3.  **Enviar el formulario:**
+    -   Haz clic en el botón "Actualizar Cookie".
+
+4.  **Verificar el resultado esperado:**
+    -   Serás redirigido a `actualizar_cookie.php`, que mostrará el mensaje: "Cookie 'usuario' actualizada con éxito a: **visitante_456**".
+    -   Para confirmar, haz clic en el enlace "Ver estado de la cookie".
+    -   La página `leer_cookie.php` ahora debe mostrar: "El valor de la cookie 'usuario' es: **visitante_456**".
+
+### Pasos para Probar la Validación
+
+1.  **Introducir valor inválido:**
+    -   Vuelve a `index.html`.
+    -   Intenta introducir un valor con un salto de línea (puedes copiar y pegar un texto con varias líneas, aunque los `input` de tipo `text` no suelen permitirlo directamente) o un carácter de control.
+    -   Si el navegador lo permite y envías el formulario, `actualizar_cookie.php` debería mostrar el mensaje de error: "Error: El valor de la cookie no puede contener caracteres de control."
+
+### Pasos para Borrar
+
+1.  **Abrir la interfaz:**
+    -   Vuelve a `index.html`.
+
+2.  **Hacer clic en el botón de borrar:**
+    -   En la sección "Borrar Cookie", haz clic en el botón "Borrar Cookie".
+
+3.  **Verificar el resultado esperado:**
+    -   Serás redirigido a `borrar_cookie.php`, que mostrará el mensaje: "La cookie 'usuario' ha sido eliminada."
+    -   Para confirmar, haz clic en el enlace "Verificar que la cookie no existe".
+    -   La página `leer_cookie.php` ahora debe mostrar el mensaje: "No se encontró la cookie 'usuario'".

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <script>
+        function mostrarInfo() {
+
+            let nombre = navigator.appName;
+            let version = navigator.appVersion;
+            let idioma = navigator.language;
+            let cookies = navigator.cookieEnabled;
+            let esChrome = navigator.userAgent.indexOf("Chrome") !== -1;
+
+
+            document.getElementById("info").innerHTML =
+                "Nombre del navegador: " + nombre + "<br>" +
+                "Versión: " + version + "<br>" +
+                "Idioma: " + idioma + "<br>" +
+                "Cookies activadas: " + cookies + "<br>";
+
+
+            if (esChrome) {
+                document.getElementById("info").innerHTML += "Estás usando Chrome";
+            }
+        }
+    </script>
+</head>
+<body onload="mostrarInfo()">
+<h2>Datos básicos del navegador</h2>
+<div id="info"></div>
+</body>
+</html>

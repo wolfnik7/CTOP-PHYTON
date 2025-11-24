@@ -1,0 +1,32 @@
+## Cómo comprobar que la Tarea 1 funciona
+
+Sigue estos pasos para verificar manualmente la funcionalidad:
+
+### Pasos
+
+1.  **Establecer la cookie:**
+    -   Abre tu navegador y navega a la URL donde se encuentra `set_cookie.php` (por ejemplo, `http://localhost/tarea-1-cookie-basica/set_cookie.php`).
+    -   La página mostrará un mensaje indicando que la cookie ha sido establecida.
+
+2.  **Leer la cookie:**
+    -   Desde la página `set_cookie.php`, haz clic en el enlace "Ir a leer la cookie" o navega directamente a `leer_cookie.php`.
+
+3.  **Verificar el resultado esperado:**
+    -   La página `leer_cookie.php` debe mostrar el siguiente texto:
+        -   "El valor de la cookie 'usuario' es: **alumno123**"
+        -   "Fecha de expiración estimada: **[YYYY-MM-DD]**" (donde la fecha será 7 días en el futuro desde el día en que la estableciste).
+
+4.  **Comprobar en las herramientas del desarrollador (Opcional):**
+    -   Abre las herramientas de desarrollador de tu navegador (normalmente con F12 o clic derecho > Inspeccionar).
+    -   Ve a la pestaña "Aplicación" (Application) o "Almacenamiento" (Storage).
+    -   Busca la sección "Cookies" y selecciona tu dominio.
+    -   Deberías ver una cookie llamada `usuario` con el valor `alumno123` y una fecha de expiración de 7 días a partir de ahora.
+
+### Escenario sin cookie
+
+1.  **Borra la cookie:**
+    -   En las herramientas de desarrollador, puedes hacer clic derecho sobre la cookie y eliminarla.
+2.  **Recarga `leer_cookie.php`:**
+    -   Actualiza la página `leer_cookie.php`.
+3.  **Verificar el resultado esperado:**
+    -   La página debe mostrar el mensaje: "No se encontró la cookie 'usuario'".

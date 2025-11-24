@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+    <script>
+        let nuevaVentana = null;
+
+        function abrirVentana() {
+
+            nuevaVentana = window.open("", "NuevaVentana", "width=400,height=300");
+            if (nuevaVentana) {
+                nuevaVentana.document.write("<h2>Esta es una nueva ventana</h2>");
+            }
+        }
+
+        function cerrarVentana() {
+
+            if (nuevaVentana && !nuevaVentana.closed) {
+                let confirmar = window.confirm("¿Seguro que quieres cerrar la ventana?");
+                if (confirmar) {
+                    nuevaVentana.close();
+                }
+            } else {
+                alert("No hay ninguna ventana abierta.");
+            }
+        }
+    </script>
+</head>
+<body>
+<button onclick="abrirVentana()">Abrir ventana</button>
+<button onclick="cerrarVentana()">Cerrar ventana</button>
+</body>
+</html>

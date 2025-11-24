@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 4</title>
+  <script>
+    function mostrarInfo() {
+
+      document.getElementById("url").innerHTML  = "URL completa: " + location.href + "<br>";
+      document.getElementById("url").innerHTML += "Protocolo: " + location.protocol + "<br>";
+      document.getElementById("url").innerHTML += "Host: " + location.hostname + "<br>";
+      document.getElementById("url").innerHTML += "Ruta: " + location.pathname + "<br>";
+      document.getElementById("url").innerHTML += "Búsqueda: " + location.search + "<br>";
+      document.getElementById("url").innerHTML += "Hash: " + location.hash + "<br>";
+    }
+
+    function irAGoogle() {
+      location.assign("https://www.google.com");
+    }
+  </script>
+</head>
+<body onload="mostrarInfo()">
+<h2>Información de la URL actual</h2>
+<div id="url"></div>
+<button onclick="irAGoogle()">Redirigir</button>
+</body>
+</html>

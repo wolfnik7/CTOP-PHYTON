@@ -1,0 +1,40 @@
+{
+  "topic": "JavaScript",
+  "questions": [
+    {
+      "id": 1,
+      "question": "¿Qué devuelve `typeof null`?",
+      "choices": [""object"", ""null"", ""undefined"", ""number""],
+      "answerIndex": 0,
+      "explanation": "Por un error histórico en las primeras versiones de JavaScript, `typeof null` devuelve "object", lo cual es una peculiaridad del lenguaje."
+    },
+    {
+      "id": 2,
+      "question": "¿Cuál es el resultado de `console.log(a)` antes de `var a = 5;`?",
+      "choices": ["5", "null", "ReferenceError", "undefined"],
+      "answerIndex": 3,
+      "explanation": "Debido al 'hoisting', la declaración `var a` se eleva al inicio de su scope, pero no su inicialización. Por lo tanto, la variable existe pero su valor es `undefined` en ese punto."
+    },
+    {
+      "id": 3,
+      "question": "¿Qué valor retorna el método `forEach` en un array?",
+      "choices": ["El array modificado", "Un nuevo array con los resultados", "undefined", "El último valor retornado por el callback"],
+      "answerIndex": 2,
+      "explanation": "El método `forEach` ejecuta una función para cada elemento del array pero siempre retorna `undefined`. No está diseñado para encadenar métodos que esperen un array como resultado."
+    },
+    {
+      "id": 4,
+      "question": "¿Cuál es el resultado de la expresión `'5' - 3`?",
+      "choices": ["'53'", "2", "NaN", "TypeError"],
+      "answerIndex": 1,
+      "explanation": "JavaScript realiza coerción de tipo. El operador de resta (`-`) convierte los operandos a números si es posible. Por lo tanto, `'5'` se convierte en `5`, y la operación es `5 - 3 = 2`."
+    },
+    {
+      "id": 5,
+      "question": "En el 'strict mode' (`'use strict';`), ¿qué sucede si asignas un valor a una variable no declarada?",
+      "choices": ["Crea una variable global", "No pasa nada", "Lanza un ReferenceError", "Lanza un TypeError"],
+      "answerIndex": 2,
+      "explanation": "El modo estricto previene la creación accidental de variables globales. Intentar asignar un valor a una variable no declarada (sin `var`, `let` o `const`) resulta en un `ReferenceError`."
+    }
+  ]
+}

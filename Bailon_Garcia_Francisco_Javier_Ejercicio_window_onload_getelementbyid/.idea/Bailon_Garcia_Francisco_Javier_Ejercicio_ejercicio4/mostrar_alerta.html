@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mostrar Alerta</title>
+</head>
+<body>
+
+  <p id="contenido">Este es el contenido que se mostrará en la alerta.</p>
+  <button onclick="mostrarAlerta()">Mostrar Alerta</button>
+
+  <script>
+    function mostrarAlerta() {
+      var texto = document.getElementById('contenido').innerText;
+      alert(texto);
+    }
+  </script>
+
+</body>
+</html>

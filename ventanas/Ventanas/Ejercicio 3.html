@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3</title>
+    <script>
+        function agregarElemento() {
+
+            let texto = prompt("Escribe el texto del nuevo elemento:");
+
+            if (texto) {
+                let nuevoLi = document.createElement("li");
+                nuevoLi.textContent = texto;
+                document.getElementById("miLista").appendChild(nuevoLi);
+            }
+        }
+    </script>
+</head>
+<body>
+<h2>Mi lista</h2>
+<ul id="miLista">
+    <li>Primer elemento</li>
+    <li>Segundo elemento</li>
+</ul>
+<button onclick="agregarElemento()">Agregar nuevo elemento</button>
+</body>
+</html>

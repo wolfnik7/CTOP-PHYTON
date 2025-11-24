@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplicación</title>
+</head>
+<body>
+
+    <input type="number" id="num1" placeholder="Número 1">
+    <input type="number" id="num2" placeholder="Número 2">
+    <button onclick="multiplicar()">Multiplicar</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function multiplicar() {
+            var num1 = parseFloat(document.getElementById('num1').value);
+            var num2 = parseFloat(document.getElementById('num2').value);
+            var resultado = num1 * num2;
+            document.getElementById('resultado').innerText = 'El resultado es: ' + resultado;
+        }
+    </script>
+
+</body>
+</html>

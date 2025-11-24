@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 5</title>
+  <script>
+    function mostrarLongitudHistorial() {
+
+      document.getElementById("longitud").innerHTML = "Longitud del historial: " + history.length;
+    }
+
+    function irAtras() {
+
+      history.back();
+    }
+
+    function irAdelante() {
+
+      history.forward();
+    }
+  </script>
+</head>
+<body onload="mostrarLongitudHistorial()">
+<h2>Navegación del Historial</h2>
+<div id="longitud"></div>
+<button onclick="irAtras()">Atrás</button>
+<button onclick="irAdelante()">Adelante</button>
+</body>
+</html>
+
+

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 6</title>
+    <script>
+        function mostrarResolucion() {
+            let ancho = screen.width;
+            let alto = screen.height;
+            let color = screen.colorDepth;
+            let anchoDisponible = screen.availWidth;
+            let altoDisponible = screen.availHeight;
+
+            let texto = "Resolución: " + ancho + " x " + alto + "<br>";
+            texto += "Profundidad de color: " + color + " bits<br>";
+            texto += "Ancho disponible: " + anchoDisponible + "<br>";
+            texto += "Alto disponible: " + altoDisponible + "<br>";
+
+            if (ancho < 1280 || alto < 720) {
+                texto += "Para mejor experiencia, usa un dispositivo con mayor resolución";
+            }
+            document.getElementById("infoPantalla").innerHTML = texto;
+        }
+    </script>
+</head>
+<body onload="mostrarResolucion()">
+<h2>Datos de la pantalla</h2>
+<div id="infoPantalla"></div>
+</body>
+</html>

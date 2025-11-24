@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivial de JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main id="quiz-container" class="card">
+        <header id="quiz-header">
+            <h1>Trivial de JavaScript</h1>
+            <p id="progress-text">Pregunta 1 / 5</p>
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+        </header>
+
+        <section id="welcome-screen">
+            <h2>¡Bienvenido!</h2>
+            <p>Pon a prueba tus conocimientos de JavaScript.</p>
+            <button id="start-btn">Comenzar</button>
+        </section>
+
+        <section id="question-screen" class="hidden">
+            <h2 id="question-text"></h2>
+            <ol id="choices-list" role="listbox"></ol>
+            <p id="explanation" class="hidden"></p>
+            <button id="next-btn" class="hidden">Siguiente</button>
+        </section>
+
+        <section id="result-screen" class="hidden">
+            <h2>Resultados</h2>
+            <p>Has acertado <span id="score-count"></span> de 5 preguntas.</p>
+            <p>Tu puntuación: <strong id="score-percentage"></strong></p>
+            <p>Mejor puntuación: <span id="best-score"></span></p>
+            <button id="retry-btn">Reintentar</button>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
